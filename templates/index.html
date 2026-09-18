@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Funny Calculator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <main class="calculator">
+
+        <header>
+            <h1>Funny Calculator</h1>
+            <p>Your slightly annoying calculator</p>
+        </header>
+
+
+        <section class="display">
+
+            <div id="expression">
+                0
+            </div>
+
+            <div id="result">
+                0
+            </div>
+
+        </section>
+
+
+        <section class="buttons">
+
+            <button data-key="7">7</button>
+            <button data-key="8">8</button>
+            <button data-key="9">9</button>
+
+            <button data-key="4">4</button>
+            <button data-key="5">5</button>
+            <button data-key="6">6</button>
+
+            <button data-key="1">1</button>
+            <button data-key="2">2</button>
+            <button data-key="3">3</button>
+
+            <button data-key="0">0</button>
+            <button data-key=".">.</button>
+
+            <button data-key="+">+</button>
+            <button data-key="-">−</button>
+            <button data-key="*">×</button>
+            <button data-key="/">÷</button>
+
+            <button data-key="Backspace">⌫</button>
+            <button data-key="Enter">=</button>
+            <button data-key="Escape">AC</button>
+
+        </section>
+
+
+        <section class="fact-box">
+
+            <span>Did you know?</span>
+
+            <p id="fact">
+                Your calculator is waiting for a question.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
